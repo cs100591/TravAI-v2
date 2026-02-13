@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { display: flex; justify-content: center; align-items: center; height: 100vh; background: #222; font-family: sans-serif; }
+    .icon-box { 
+      width: 400px; height: 400px; /* Bigger for detail */
+      box-shadow: 0 40px 100px rgba(0,0,0,0.8); 
+      border-radius: 90px; 
+      overflow: hidden;
+      background: #000;
+      display: flex; align-items: center; justify-content: center;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="icon-box">
+    <svg width="300" height="300" viewBox="0 0 100 100">
+      <!-- Glitch Globe -->
+      <g opacity="0.9">
+        <!-- Left Normal -->
+        <path d="M50 10 A40 40 0 0 0 50 90" fill="none" stroke="white" stroke-width="2"/>
+        <path d="M50 10 Q10 50 50 90" fill="none" stroke="white" stroke-width="1" stroke-dasharray="2,2"/>
+        <line x1="10" y1="50" x2="50" y2="50" stroke="white" stroke-width="1"/>
+        
+        <!-- Right Glitch (Cyan/Magenta shift) -->
+        <g transform="translate(4,0)">
+            <path d="M50 10 A40 40 0 0 1 50 90" fill="none" stroke="#00ffff" stroke-width="2" stroke-dasharray="10,5"/>
+            <rect x="55" y="30" width="30" height="4" fill="#ff00ff"/>
+            <rect x="60" y="60" width="20" height="3" fill="#00ffff"/>
+            <path d="M50 10 Q90 50 50 90" fill="none" stroke="#ff00ff" stroke-width="1" opacity="0.7"/>
+        </g>
+      </g>
+
+      <!-- Paper Plane (Breaking Through) -->
+      <!-- Centered and flying up-right -->
+      <g transform="translate(50, 50) rotate(-15) translate(-50, -50)">
+        <path d="M35 65 L75 50 L35 35 L45 50 Z" fill="white" stroke="black" stroke-width="2" stroke-linejoin="round"/>
+        <!-- Glitch Tail for Plane -->
+        <path d="M35 65 L20 70" stroke="#ff00ff" stroke-width="3"/>
+        <path d="M35 35 L20 30" stroke="#00ffff" stroke-width="3"/>
+      </g>
+    </svg>
+  </div>
+
+</body>
+</html>

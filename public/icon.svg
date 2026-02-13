@@ -1,0 +1,71 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background: Vibrant Red -->
+  <rect width="512" height="512" fill="#E62E2D"/>
+  
+  <!-- Boarding Pass (Ticket) -->
+  <g transform="translate(56, 156)">
+    <!-- Ticket Body -->
+    <rect width="400" height="200" rx="20" fill="white" stroke="#991F1F" stroke-width="0"/>
+    
+    <!-- Red Top Strip -->
+    <path d="M0 20 Q0 0 20 0 L380 0 Q400 0 400 20 L400 40 L0 40 Z" fill="#D41C1C"/>
+    
+    <!-- Barcode Left -->
+    <g transform="translate(20, 60)">
+      <rect width="6" height="120" x="0" fill="black"/>
+      <rect width="3" height="120" x="10" fill="black"/>
+      <rect width="8" height="120" x="16" fill="black"/>
+      <rect width="4" height="120" x="28" fill="black"/>
+      <rect width="6" height="120" x="36" fill="black"/>
+    </g>
+    
+    <!-- Text Content -->
+    <g transform="translate(70, 90)">
+      <!-- BF Text -->
+      <text x="0" y="30" font-family="Arial, sans-serif" font-weight="900" font-size="50" fill="black">BF</text>
+      <!-- Plane Icon Small -->
+      <path d="M80 15 L100 5 L90 25 L110 30" stroke="black" stroke-width="4" fill="none"/>
+      
+      <!-- Lines -->
+      <rect x="0" y="50" width="120" height="8" fill="black"/>
+      <rect x="0" y="70" width="80" height="8" fill="black"/>
+    </g>
+    
+    <!-- Right Side Info -->
+    <g transform="translate(280, 60)">
+      <rect width="80" height="6" y="10" fill="black"/>
+      <rect width="50" height="6" y="25" fill="black"/>
+      <rect width="80" height="6" y="40" fill="black"/>
+      
+      <!-- Red Accent -->
+      <rect width="30" height="10" x="50" y="40" fill="#E62E2D"/>
+      
+      <!-- Numbers -->
+      <text x="0" y="100" font-family="Arial, sans-serif" font-weight="bold" font-size="30" fill="#D41C1C">03</text>
+      <text x="50" y="100" font-family="Arial, sans-serif" font-weight="bold" font-size="30" fill="#D41C1C">14</text>
+    </g>
+    
+    <!-- Dashed Line / Cutout -->
+    <line x1="260" y1="40" x2="260" y2="200" stroke="#ccc" stroke-width="2" stroke-dasharray="6,4"/>
+    <circle cx="260" cy="200" r="10" fill="#E62E2D"/>
+    <circle cx="260" cy="0" r="10" fill="#E62E2D"/>
+  </g>
+
+  <!-- Paper Plane (3D Origami Style) -->
+  <g transform="translate(256, 256) rotate(-15) translate(-120, -100) scale(1.2)">
+    <!-- Shadow -->
+    <path d="M10 170 L200 80 L120 180 Z" fill="black" opacity="0.2" transform="translate(10, 10)"/>
+    
+    <!-- Left Wing (Darker) -->
+    <path d="M10 170 L200 80 L90 140 Z" fill="#E0E0E0" stroke="#8B0000" stroke-width="2"/>
+    
+    <!-- Right Wing (Main) -->
+    <path d="M10 170 L200 80 L120 180 Z" fill="white" stroke="#8B0000" stroke-width="3"/>
+    
+    <!-- Fold Detail -->
+    <path d="M10 170 L90 140 L120 180" fill="#F5F5F5" stroke="#8B0000" stroke-width="2"/>
+    
+    <!-- Center Line -->
+    <line x1="10" y1="170" x2="200" y2="80" stroke="#8B0000" stroke-width="1"/>
+  </g>
+</svg>

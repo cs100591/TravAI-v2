@@ -1,0 +1,5 @@
+{
+  "name": "TravelAI Itinerary Generator",
+  "description": "An AI-powered travel planner that generates visually stunning, chronological daily itineraries based on your destination and duration preferences.",
+  "requestFramePermissions": []
+}

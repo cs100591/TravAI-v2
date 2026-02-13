@@ -1,0 +1,13 @@
+export const LIMITS = {
+  MAX_DAILY_GENERATIONS: 1,
+  MAX_DAILY_CHAT: 5,
+  MAX_STORAGE_MB: 4,
+  STORAGE_WARNING_MB: 3,
+};
+
+export const ANIMATION = {
+  FADE_IN_DELAY: 0.1,
+  STAGGER_DELAY: 0.05,
+};
+
+export const AD_INTERSTITIAL_INTERVAL = 4;

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { display: flex; gap: 40px; justify-content: center; align-items: center; height: 100vh; background: #f0f0f0; font-family: sans-serif; }
+    .container { text-align: center; }
+    .icon-box { 
+      width: 200px; height: 200px; 
+      box-shadow: 0 20px 40px rgba(0,0,0,0.2); 
+      border-radius: 40px; /* iOS style rounded rect */
+      overflow: hidden;
+      margin-bottom: 20px;
+      background: white;
+    }
+    h3 { margin: 0; color: #333; font-size: 14px; text-transform: uppercase; letter-spacing: 2px; }
+  </style>
+</head>
+<body>
+
+  <!-- Option A: The Escape -->
+  <div class="container">
+    <div class="icon-box">
+      <svg width="200" height="200" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <rect width="100" height="100" fill="black"/>
+        <!-- Circle -->
+        <circle cx="50" cy="50" r="25" stroke="white" stroke-width="6" fill="none" opacity="0.5"/>
+        <!-- Arrow Breaking Out -->
+        <path d="M50 50 L80 20" stroke="white" stroke-width="8" stroke-linecap="round"/>
+        <path d="M80 20 L55 20 L80 45" stroke="white" stroke-width="0" fill="white"/> <!-- Arrowhead -->
+        <polygon points="82,18 82,40 60,18" fill="white"/>
+      </svg>
+    </div>
+    <h3>Option A<br>The Escape</h3>
+  </div>
+
+  <!-- Option B: The Compass -->
+  <div class="container">
+    <div class="icon-box">
+      <svg width="200" height="200" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <rect width="100" height="100" fill="white"/>
+        <!-- Stylized Compass -->
+        <path d="M50 15 L60 50 L50 85 L40 50 Z" fill="black"/>
+        <circle cx="50" cy="50" r="3" fill="white"/>
+        <path d="M50 10 L50 20 M50 80 L50 90 M10 50 L20 50 M80 50 L90 50" stroke="black" stroke-width="2"/>
+        <!-- Tactical Corners -->
+        <path d="M10 10 L30 10 M10 10 L10 30" stroke="black" stroke-width="2" fill="none"/>
+        <path d="M90 90 L70 90 M90 90 L90 70" stroke="black" stroke-width="2" fill="none"/>
+      </svg>
+    </div>
+    <h3>Option B<br>The Compass</h3>
+  </div>
+
+  <!-- Option C: The Monolith -->
+  <div class="container">
+    <div class="icon-box">
+      <svg width="200" height="200" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <rect width="100" height="100" fill="#111"/>
+        <!-- Abstract T / Path -->
+        <path d="M30 30 L70 30 L70 40 L55 40 L55 75 L45 75 L45 40 L30 40 Z" fill="white"/>
+        <circle cx="70" cy="30" r="5" fill="#111"/> <!-- Cutout dot -->
+        <path d="M70 70 L80 80" stroke="white" stroke-width="2"/>
+        <path d="M20 80 L30 70" stroke="white" stroke-width="2"/>
+      </svg>
+    </div>
+    <h3>Option C<br>The Monolith</h3>
+  </div>
+
+</body>
+</html>
